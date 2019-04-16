@@ -6,11 +6,14 @@ sudo -i
     
 wget -N https://git.io/fhHAv && chmod +x fhHAv && bash fhHAv
 
-启动 /etc/init.d/mtproxy-go start
+启动：   /etc/init.d/mtproxy-go start
 
-停止 /etc/init.d/mtproxy-go stop
+停止：   /etc/init.d/mtproxy-go stop
 
-重启 /etc/init.d/mtproxy-go restart
+重启：   /etc/init.d/mtproxy-go restart
 
-查看状态  /etc/init.d/mtproxy-go status
+查看状态：   /etc/init.d/mtproxy-go status
+
+
+
 -------------------------------------============================
